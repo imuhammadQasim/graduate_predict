@@ -1,0 +1,56 @@
+{
+  "feature_order": [
+    "matric_percentage",
+    "intermediate_percentage",
+    "degree_percentage",
+    "employability_test_score",
+    "internships",
+    "projects",
+    "communication_rating",
+    "technical_rating",
+    "backlogs",
+    "degree_type_ADP",
+    "degree_type_BS",
+    "degree_type_Masters",
+    "work_experience",
+    "employability_training"
+  ],
+  "medians": {
+    "matric_percentage": 72.0,
+    "intermediate_percentage": 68.99,
+    "degree_percentage": 70.0,
+    "employability_test_score": 69.0,
+    "internships": 1.0,
+    "projects": 4.0,
+    "communication_rating": 6.0,
+    "technical_rating": 6.0,
+    "backlogs": 1.0
+  },
+  "modes": {
+    "degree_type": "BS",
+    "work_experience": "No",
+    "employability_training": "Yes"
+  },
+  "means": {
+    "matric_percentage": 72.03031022222223,
+    "intermediate_percentage": 68.98648644444445,
+    "degree_percentage": 70.02290222222221,
+    "employability_test_score": 69.38535555555555,
+    "internships": 0.7740888888888889,
+    "projects": 3.7342222222222223,
+    "communication_rating": 5.501644444444445,
+    "technical_rating": 5.6918,
+    "backlogs": 0.8881333333333333
+  },
+  "stds": {
+    "matric_percentage": 8.45936290176525,
+    "intermediate_percentage": 8.354565547547084,
+    "degree_percentage": 9.938441524336788,
+    "employability_test_score": 13.90955590736983,
+    "internships": 0.8447404288293331,
+    "projects": 0.9237279274497535,
+    "communication_rating": 1.5153575178529919,
+    "technical_rating": 1.99465159419439,
+    "backlogs": 0.970942991804016
+  }
+}
